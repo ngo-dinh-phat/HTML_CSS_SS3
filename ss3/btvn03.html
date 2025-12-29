@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tạo form điền thông tin</title>
+</head>
+<body>
+    <table>
+        <form>
+            <tr>
+                <td><label for="hoten">Họ và tên:</label></td>
+                <td><input type="text" name="hoten" id="hoten" /></td>
+            </tr>
+            <tr>
+                <td><label for="EMAIL">Email:</label></td>
+                <td><input type="email" id="EMAIL" name="email" /></td>
+            </tr>
+            <tr>
+                <td><label for="date">Ngày sinh:</label></td>
+                <td><input type="date" id="date" name="date" /></td>
+            </tr>
+            <tr>
+                <td><label for="gender">Giới tính:</label></td>
+                <td>
+                    <input type="radio" name="gender" value="male" /> Nam
+                    <input type="radio" name="gender" value="female" /> Nữ
+                </td>
+            </tr>
+            <tr>
+                <td><label for="sdt">Số điện thoại:</label></td>
+                <td><input type="tel" pattern="[0-9]{10}" id="sdt" /></td>
+            </tr>
+            <tr>
+                <td><label for="Chuyen nganh">Chuyên ngành:</label></td>
+                <td> <input type="text" id="chuyen nganh" name="chuyen nganh" /></td>
+            </tr>
+            <tr>
+                <td><label for="Nam">Năm nhập học:</label></td>
+                <td><input type="number" max="2025" min="0" /></td>
+            </tr>
+            <tr>
+                <td><label for="GPA">Điểm GPA</label></td>
+                <td><input type="text" id="GPA" max="10" min="0" /></td>
+            </tr>
+            <tr>
+                <td><label for="diachi">Địa chỉ:</label></td>
+                <td><textarea id="diachi"></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="lophoc">Lớp Học</label></td>
+                <td>
+                    <select>
+                        <option>Lớp 1</option>
+                        <option>Lớp 2</option>
+                        <option>Lớp 3</option>
+                        <option>Lớp 4</option>
+                        <option>Lớp 5</option>
+                        <option>Lớp 6</option>
+                        <option>Lớp 7</option>
+                        <option>Lớp 8</option>
+                        <option>Lớp 9</option>
+                        <option>Lớp 10</option>
+                        <option>Lớp 11</option>
+                        <option>Lớp 12</option>
+                        <option>Đại học</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="dangkyhoc">Ngày đăng ký học</label></td>
+                <td><input type="datetime-local" name="dangkyhoc" id="dangkyhoc" /></td>
+            </tr>
+            <tr>
+                <td><input type="submit" value="Gửi Thông Tin" /></td>
+            </tr>
+        </form>
+    </table>
+
+
+
+    
+</body>
+</html>
